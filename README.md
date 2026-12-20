@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey, I'm Priscilla384
 
-<!--
-**Priscilla384/Priscilla384** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+One more refactor. CS student.
 
-Here are some ideas to get you started:
+> Hello world, I'm a security researcher. Into blogging.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+
+- Native Croatian, fluent Ukrainian
+
+### These days
+
+- 🧪 Exploring automation
+- 🔨 Building a tiny web service
+- 📚 Learning Dart and Rust
+
+_Feel free to reach out if something here resonates._
